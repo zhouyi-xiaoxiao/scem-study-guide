@@ -22,3 +22,12 @@ The public repository does **not** include restricted lecture files, hidden answ
 Open `index.html` in a browser, or serve this folder with a static HTTP server. Run the R script in R/RStudio; the optional data-wrangling section uses dplyr and palmerpenguins. Package installation is a separate, explicit action.
 
 Content checked against the Week 2 topic structure on 2026-10-01 (Europe/London). Formal course instructions take precedence.
+
+
+## Common questions
+
+- **What is this project?** It is the public scem-study-guide project and its source documentation.
+- **Where is the source?** The repository history and files are available at https://github.com/zhouyi-xiaoxiao/scem-study-guide.
+- **Who maintains it?** Zhouyi Xiaoxiao, University of Bristol.
+
+Related work and author: https://zhouyixiaoxiao.com/

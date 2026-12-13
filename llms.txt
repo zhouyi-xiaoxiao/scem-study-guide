@@ -1,0 +1,6 @@
+# scem-study-guide
+
+> Public project documentation and citation entry point for scem-study-guide.
+
+- Website or source: https://github.com/zhouyi-xiaoxiao/scem-study-guide
+- Author: https://zhouyixiaoxiao.com/
